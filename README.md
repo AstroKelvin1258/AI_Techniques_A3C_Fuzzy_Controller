@@ -45,12 +45,12 @@ reasoning approaches in Artificial Intelligence.
 
 ## 📁 Repository Structure
 
-AI-Techniques-A3C-Fuzzy-Controller/
- README.md
- .gitignore
- requirements.txt
- fuzzy_controller.ipynb
- AI_Techniques_Report.pdf
+AI-Techniques-A3C-Fuzzy-Controller/,
+ README.md,
+ .gitignore,
+ requirements.txt,
+ fuzzy_controller.ipynb,
+ AI_Techniques_Report.pdf,
 
 
 ---
