@@ -46,11 +46,11 @@ reasoning approaches in Artificial Intelligence.
 ## 📁 Repository Structure
 
 AI-Techniques-A3C-Fuzzy-Controller/
-├── README.md
-├── .gitignore
-├── requirements.txt
-├── fuzzy_controller.ipynb
-└── AI_Techniques_Report.pdf
+ README.md
+ .gitignore
+ requirements.txt
+ fuzzy_controller.ipynb
+ AI_Techniques_Report.pdf
 
 
 ---
@@ -64,7 +64,7 @@ AI-Techniques-A3C-Fuzzy-Controller/
 
 ### Steps
 
-1. Clone the repository:
+Clone the repository:
 
 bash
 git clone https://github.com/AstroKelvin1258/AI-Techniques-A3C-Fuzzy-Controller.git
@@ -79,7 +79,7 @@ jupyter notebook
 
 ▶️ How to Use
 
-Open Jupyter Notebook in your browser
+Open Jupyter Notebook 
 
 Navigate to the project folder
 
